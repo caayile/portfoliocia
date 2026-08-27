@@ -1,0 +1,380 @@
+{
+  "name": "Suciana Nurika Apriliani",
+  "nickname": "Ciaa",
+  "tagline": "Frontend Developer · Data Entry · Design · Content Creator · Editor Video ",
+  "greeting": "Designer & Frontend Developer",
+  "bio": "Aku suka membuat hal hal yang lucu dan cantik ^__^",
+  "about": "Saya Suciana Nurika Apriliani, biasa dipanggil Ciaa. Saya Mahasiswa aktif D3 Teknik Informatika Universitas Sebelas Maret, saya memiliki minat dibidang technology, data analytics, content creator, dan design. ",
+  "email": "suciana.work@gmail.com",
+  "instagram": "clnciaaa",
+  "tiktok": "caayle",
+  "github": "https://github.com/caayile",
+  "location": "Indonesia",
+  "photo": "/uploads/7259fbe5-8d76-4e5c-96e2-38c44a215d33.jpeg",
+  "cv": "/uploads/5671d1de-1b27-461a-8c2c-ed0a82b20b80.pdf",
+  "education": [
+    {
+      "id": "smp",
+      "period": "2018 — 2021",
+      "school": "SMP Negeri 1 Polokarto",
+      "major": "SMP",
+      "note": ""
+    },
+    {
+      "id": "smk",
+      "period": "2021 — 2024",
+      "school": "SMK Muhammadiyah 1 Sukoharjo",
+      "major": "SMK",
+      "note": ""
+    },
+    {
+      "id": "uns",
+      "period": "2024 — Sekarang",
+      "school": "Universitas Sebelas Maret",
+      "major": "D3 Teknik Informatika",
+      "note": "GPA 3.80"
+    }
+  ],
+  "experience": [
+    {
+      "id": "emailkomp-head-2026",
+      "org": "Emailkomp UNS",
+      "role": "Head of Creative Economy Department",
+      "period": "2026",
+      "description": "Led the division and coordinated fundraising programs and team activities."
+    },
+    {
+      "id": "pkkmb-branding-2026",
+      "org": "PKKMB UNS",
+      "role": "Staff of Branding and Publication",
+      "period": "2026",
+      "description": "Designed and managed promotional content for event branding, TikTok content, and editing."
+    },
+    {
+      "id": "emailkomp-staff-2025",
+      "org": "Emailkomp UNS",
+      "role": "Creative Economy Staff",
+      "period": "2025",
+      "description": "Managed member data and transaction records to ensure accurate documentation."
+    },
+    {
+      "id": "sif-bazaar-2025",
+      "org": "SIF",
+      "role": "Fundraising and Bazaar Committee",
+      "period": "2025",
+      "description": "Managed product sales and supported promotional activities during bazaar events."
+    }
+  ],
+  "internships": [
+    {
+      "id": "9b541d57-bfe1-4a82-85c7-385a1e12267c",
+      "org": "M-One Tech",
+      "role": "Frontend Developer",
+      "period": "August 2023 - November 2023",
+      "description": ""
+    },
+    {
+      "id": "35fde847-5383-4bfb-b6c4-b22eb1685691",
+      "org": "Ivosight",
+      "role": "Backend Developer",
+      "period": "January 2024 - February 2024",
+      "description": ""
+    },
+    {
+      "id": "3306b5e4-00f9-4eaf-8e3d-3dde935ec3bb",
+      "org": "Hummalabs",
+      "role": "Frontend Developer | UI / UX Designer",
+      "period": "February 2026 - July 2026 ",
+      "description": ""
+    },
+    {
+      "id": "cfb359ac-ef5e-4acb-ba7f-95f853e203e3",
+      "org": "Tiga Serangkai Inti Corporate",
+      "role": "Fullstack Developer",
+      "period": "July 2026 - Present",
+      "description": ""
+    }
+  ],
+  "projects": [
+    {
+      "id": "f4f893df-e1d9-438b-9816-7b3ca44f478a",
+      "title": "Library Book",
+      "description": "Mobile Developer Dart | Final Project",
+      "image": ""
+    },
+    {
+      "id": "0d2bf0e3-c3ec-4369-a5cf-4d8841b845c3",
+      "title": "Photobooth Website AI",
+      "description": "",
+      "image": ""
+    },
+    {
+      "id": "2da62572-eecc-4795-b819-d69a699bf12d",
+      "title": "Bootcamp & Internship Platform",
+      "description": "Fullstack Developer Intern at Tiga Serangkai",
+      "image": ""
+    },
+    {
+      "id": "d992dd9f-9c06-446a-be4b-4ec39d620fa1",
+      "title": "Strawfuel",
+      "description": "Web Pemrograman Olivia x UNESA",
+      "image": "/uploads/62606ad4-a802-4e04-8885-454eb88588ed.png"
+    },
+    {
+      "id": "e65d0255-6c2f-42d5-a3ff-018894aa1b72",
+      "title": "Atap",
+      "description": "Frontend Developer + UI / UX",
+      "image": "/uploads/22a55421-cc9f-4a92-9ed2-0f6569230b01.png"
+    },
+    {
+      "id": "5553023a-498a-49f9-a827-a05ee91103ae",
+      "title": "Dino Endless Runner #Game Developer",
+      "description": "Game 2D",
+      "image": ""
+    }
+  ],
+  "fields": [
+    {
+      "slug": "web-programmer",
+      "title": "Web Programmer",
+      "emoji": "",
+      "short": "Membangun website yang lucu, rapi, dan nyaman dipakai.",
+      "description": "Aku merancang dan membangun tampilan website mulai dari struktur, interaksi, sampai detail visual. Fokusnya biar pengunjung betah, mudah menemukan informasi, dan merasakan karakter brand-mu.",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Next.js",
+        "Tailwind"
+      ],
+      "highlights": [
+        "Landing page dan portofolio yang hidup",
+        "Tampilan mobile-friendly",
+        "Animasi halus tanpa bikin lelah mata"
+      ]
+    },
+    {
+      "slug": "data-entry",
+      "title": "Data Entry",
+      "emoji": "",
+      "short": "Merapikan data dengan teliti, cepat, dan rapi.",
+      "description": "Aku terbiasa mengolah data dalam jumlah banyak: input, cek ulang, rapikan format, dan pastikan isinya akurat. Cocok untuk spreadsheet, database sederhana, dan administrasi digital.",
+      "skills": [
+        "Excel",
+        "Google Sheets",
+        "Word",
+        "Typing",
+        "Accuracy"
+      ],
+      "highlights": [
+        "Input data cepat dan minim error",
+        "Rapikan tabel dan format dokumen",
+        "Rapi, konsisten, dan mudah dilacak"
+      ]
+    },
+    {
+      "slug": "design",
+      "title": "Design",
+      "emoji": "",
+      "short": "Desain visual yang manis, bersih, dan berkarakter.",
+      "description": "Dari feed Instagram, poster, sampai aset website — aku suka merangkai warna, tipografi, dan elemen lucu biar desainnya terasa hangat dan tetap profesional.",
+      "skills": [
+        "Canva",
+        "Figma",
+        "Photoshop",
+        "Color",
+        "Layout"
+      ],
+      "highlights": [
+        "Feed dan konten sosial media",
+        "Poster, flyer, dan thumbnail",
+        "Aset visual untuk website"
+      ]
+    },
+    {
+      "slug": "content-creator",
+      "title": "Content Creator",
+      "emoji": "",
+      "short": "Menyusun ide konten yang ringan, lucu, dan nyambung.",
+      "description": "Aku membantu merancang ide, caption, dan alur konten supaya pesanmu mudah dipahami. Bisa untuk edukasi, branding personal, atau promosi yang tetap terasa natural.",
+      "skills": [
+        "Copywriting",
+        "Ide Konten",
+        "Caption",
+        "Storytelling"
+      ],
+      "highlights": [
+        "Ide konten sesuai karakter brand",
+        "Caption yang ramah dan jelas",
+        "Rencana unggahan yang rapi"
+      ]
+    },
+    {
+      "slug": "editor-video",
+      "title": "Editor Video",
+      "emoji": "",
+      "short": "Merangkai video yang ritmenya pas dan enak ditonton.",
+      "description": "Aku mengedit video pendek maupun panjang: potong, transisi, teks, musik, dan warna. Tujuannya biar ceritanya nyampe, tidak bertele-tele, dan tetap gemas kalau perlu.",
+      "skills": [
+        "CapCut",
+        "Premiere",
+        "Transisi",
+        "Subtitle",
+        "Color"
+      ],
+      "highlights": [
+        "Reels, TikTok, dan short video",
+        "Video profil atau dokumentasi",
+        "Teks, musik, dan transisi yang pas"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "html",
+      "name": "HTML",
+      "icon": "/tools/html5.svg"
+    },
+    {
+      "id": "css",
+      "name": "CSS",
+      "icon": "/tools/css.svg"
+    },
+    {
+      "id": "js",
+      "name": "JavaScript",
+      "icon": "/tools/javascript.svg"
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "icon": "/tools/react.svg"
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "icon": "/tools/nextdotjs.svg"
+    },
+    {
+      "id": "tailwind",
+      "name": "Tailwind",
+      "icon": "/tools/tailwindcss.svg"
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "icon": "/tools/figma.svg"
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "icon": "/tools/canva.svg"
+    },
+    {
+      "id": "capcut",
+      "name": "CapCut",
+      "icon": "/tools/capcut.svg"
+    },
+    {
+      "id": "excel",
+      "name": "Excel",
+      "icon": "/tools/microsoftexcel.svg"
+    },
+    {
+      "id": "word",
+      "name": "Word",
+      "icon": "/tools/microsoftword.svg"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "icon": "/tools/git.svg"
+    },
+    {
+      "id": "vscode",
+      "name": "VS Code",
+      "icon": "/tools/visualstudiocode.svg"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "icon": "/tools/github.svg"
+    },
+    {
+      "id": "nodejs",
+      "name": "Node Js",
+      "icon": "/tools/nodedotjs.svg"
+    },
+    {
+      "id": "react-js",
+      "name": "React Js",
+      "icon": "/tools/react.svg"
+    },
+    {
+      "id": "laravel",
+      "name": "Laravel",
+      "icon": "/tools/laravel.svg"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "icon": "/tools/php.svg"
+    },
+    {
+      "id": "blade",
+      "name": "Blade",
+      "icon": "/tools/blade.svg"
+    },
+    {
+      "id": "bun",
+      "name": "Bun",
+      "icon": "/tools/bun.svg"
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "icon": "/tools/postgresql.svg"
+    },
+    {
+      "id": "laragon",
+      "name": "Laragon",
+      "icon": "/tools/laragon.svg"
+    },
+    {
+      "id": "dart",
+      "name": "Dart",
+      "icon": "/tools/dart.svg"
+    },
+    {
+      "id": "flutter",
+      "name": "Flutter",
+      "icon": "/tools/flutter.svg"
+    },
+    {
+      "id": "android-studio",
+      "name": "Android Studio",
+      "icon": "/tools/androidstudio.svg"
+    },
+    {
+      "id": "unity",
+      "name": "Unity",
+      "icon": "/tools/unity.svg"
+    },
+    {
+      "id": "csharp",
+      "name": "C#",
+      "icon": "/tools/csharp.svg"
+    },
+    {
+      "id": "cplusplus",
+      "name": "C++",
+      "icon": "/tools/cplusplus.svg"
+    },
+    {
+      "id": "bootstrap",
+      "name": "Bootstrap",
+      "icon": "/tools/bootstrap.svg"
+    }
+  ]
+}

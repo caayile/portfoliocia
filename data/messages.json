@@ -1,0 +1,22 @@
+[
+  {
+    "name": "hy",
+    "email": "sucianaapriliani06@gmail.com",
+    "message": "hy",
+    "emailed": false,
+    "emailError": "Email suciana.work@gmail.com belum diaktifkan di FormSubmit. Buka inbox email tersebut dan klik tombol \"Activate Form\".",
+    "id": "79d2cd02-0c70-45b8-87bc-dab805ebcb92",
+    "createdAt": "2026-08-27T02:23:50.458Z",
+    "read": false
+  },
+  {
+    "name": "Rekruter Uji",
+    "email": "rekruter@example.com",
+    "message": "Halo Ciaa, saya tertarik dengan portofoliomu.\nBoleh diskusi lebih lanjut?",
+    "emailed": false,
+    "emailError": "Email suciana.work@gmail.com belum diaktifkan di FormSubmit. Buka inbox email tersebut dan klik tombol \"Activate Form\".",
+    "id": "2534da30-5437-4f91-89e4-5b15c5bdc6c0",
+    "createdAt": "2026-08-27T02:25:53.811Z",
+    "read": false
+  }
+]
