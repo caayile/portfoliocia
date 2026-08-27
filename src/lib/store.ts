@@ -21,7 +21,7 @@ async function writeJson(file: string, value: unknown) {
 }
 
 export async function getSite(): Promise<SiteData> {
-  noStore();
+  if (process.env.GITHUB_PAGES !== "true") noStore();
   const data = await readJson<SiteData>("site.json", {
     name: "Suciana Nurika Apriliani",
     nickname: "Ciaa",
@@ -61,7 +61,7 @@ export async function saveSite(site: SiteData) {
 }
 
 export async function getCertificates(): Promise<Certificate[]> {
-  noStore();
+  if (process.env.GITHUB_PAGES !== "true") noStore();
   const list = await readJson<Certificate[]>("certificates.json", []);
   return list.sort((a, b) => (a.date < b.date ? 1 : -1));
 }
@@ -71,7 +71,7 @@ export async function saveCertificates(list: Certificate[]) {
 }
 
 export async function getMessages(): Promise<ContactMessage[]> {
-  noStore();
+  if (process.env.GITHUB_PAGES !== "true") noStore();
   const list = await readJson<ContactMessage[]>("messages.json", []);
   return list.sort((a, b) => (a.createdAt < b.createdAt ? 1 : -1));
 }

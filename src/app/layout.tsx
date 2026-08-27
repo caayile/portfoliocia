@@ -2,6 +2,7 @@ import { Playfair_Display, Great_Vibes, Nunito, Pacifico, Fredoka, Chewy } from 
 import type { Metadata } from "next";
 import "./globals.css";
 import { PublicFrame } from "@/components/PublicFrame";
+import { withBase } from "@/lib/paths";
 import { getSite } from "@/lib/store";
 
 const serif = Playfair_Display({
@@ -46,7 +47,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: `${site.nickname || site.name} · Portofolio`,
     description: site.bio || "Portofolio.",
-    icons: { icon: "/favicon.svg" },
+    icons: { icon: withBase("/favicon.svg") },
   };
 }
 

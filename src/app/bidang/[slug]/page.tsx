@@ -3,6 +3,11 @@ import { notFound } from "next/navigation";
 import { CertificateCard } from "@/components/CertificateCard";
 import { getCertificates, getSite } from "@/lib/store";
 
+export async function generateStaticParams() {
+  const site = await getSite();
+  return site.fields.map((field) => ({ slug: field.slug }));
+}
+
 export default async function BidangDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const site = await getSite();

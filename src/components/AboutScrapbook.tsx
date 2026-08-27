@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import { ToolIcon } from "@/components/ToolIcon";
+import { withBase } from "@/lib/paths";
 import type { Certificate, SiteData } from "@/lib/types";
 import type { ReactNode } from "react";
 
@@ -109,7 +110,7 @@ export function AboutScrapbook({ site, certificates }: { site: SiteData; certifi
                 <div className="washi absolute -left-4 top-8 z-10 h-5 w-16 -rotate-12" />
                 {site.photo ? (
                   // eslint-disable-next-line @next/next/no-img-element
-                  <img src={site.photo} alt={site.name} className="aspect-[4/5] w-full object-cover" />
+                  <img src={withBase(site.photo)} alt={site.name} className="aspect-[4/5] w-full object-cover" />
                 ) : (
                   <div className="grid aspect-[4/5] place-items-center bg-[#ffe4ef] font-bubble text-6xl font-bold text-white">
                     {(site.nickname || firstName).slice(0, 1)}

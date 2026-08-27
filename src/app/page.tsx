@@ -2,11 +2,13 @@ import Link from "next/link";
 import { HomeHero } from "@/components/HomeHero";
 import { ToolTrain } from "@/components/ToolOrbit";
 import { Wave } from "@/components/Wave";
+import { withBase } from "@/lib/paths";
 import { getSite } from "@/lib/store";
 
 export default async function HomePage() {
   const site = await getSite();
   const cvName = `CV-${site.name.replace(/\s+/g, "-")}`;
+  const cvHref = withBase(site.cv);
 
   return (
     <div>
@@ -15,10 +17,10 @@ export default async function HomePage() {
       <div className="relative z-20 -mt-4 flex flex-wrap justify-center gap-3 px-4 pb-6">
         {site.cv ? (
           <>
-            <a href={site.cv} target="_blank" rel="noreferrer" className="cv-btn bg-[#ff7eb3] text-white shadow-[0_5px_0_#ee6a9f]">
+            <a href={cvHref} target="_blank" rel="noreferrer" className="cv-btn bg-[#ff7eb3] text-white shadow-[0_5px_0_#ee6a9f]">
               Lihat CV
             </a>
-            <a href={site.cv} download={cvName} className="cv-btn border-2 border-[#ff7eb3] bg-white text-[#ee6a9f]">
+            <a href={cvHref} download={cvName} className="cv-btn border-2 border-[#ff7eb3] bg-white text-[#ee6a9f]">
               Unduh CV
             </a>
           </>

@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { withBase } from "@/lib/paths";
 
 const links = [
   { href: "/", label: "Home", icon: "/nav/home.png", alt: "Ikon rumah pastel" },
@@ -21,13 +22,14 @@ export function Navbar({ brand, photo }: { brand: string; photo?: string }) {
       <div className="header-banner">
         {photo ? (
           <Image
-            src={photo}
+            src={withBase(photo)}
             alt=""
             aria-hidden
             fill
             sizes="100vw"
             className="header-banner-photo"
             priority
+            unoptimized
           />
         ) : null}
         <div className="header-banner-veil" aria-hidden />
@@ -56,7 +58,7 @@ export function Navbar({ brand, photo }: { brand: string; photo?: string }) {
                   className={`nav-img-item ${active ? "is-active" : ""}`}
                 >
                   <span className="nav-img-shell">
-                    <Image src={l.icon} alt={l.alt} width={96} height={96} className="nav-img" />
+                    <Image src={withBase(l.icon)} alt={l.alt} width={96} height={96} className="nav-img" unoptimized />
                   </span>
                   <span className="nav-img-label">{l.label}</span>
                 </Link>

@@ -1,5 +1,6 @@
 "use client";
 
+import { withBase } from "@/lib/paths";
 import { resolveToolIcon } from "@/lib/toolIcons";
 import type { ToolItem } from "@/lib/types";
 import { useEffect, useState } from "react";
@@ -13,7 +14,7 @@ export function ToolIcon({
   size?: number;
   className?: string;
 }) {
-  const src = resolveToolIcon(tool);
+  const src = withBase(resolveToolIcon(tool));
   const [failed, setFailed] = useState(false);
   const [loaded, setLoaded] = useState(false);
 

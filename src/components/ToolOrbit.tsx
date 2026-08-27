@@ -2,6 +2,7 @@
 
 import type { ToolItem } from "@/lib/types";
 import { ToolIcon } from "@/components/ToolIcon";
+import { withBase } from "@/lib/paths";
 import { useMemo } from "react";
 
 function ToolFace({ tool }: { tool: ToolItem }) {
@@ -67,7 +68,7 @@ export function ToolOrbit({ tools, photo, name }: { tools: ToolItem[]; photo: st
       >
         {photo ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={photo} alt={name} className="h-full w-full object-cover" />
+          <img src={withBase(photo)} alt={name} className="h-full w-full object-cover" />
         ) : (
           <div className="grid h-full place-items-center px-3 text-center">
             <p className="font-display text-sm font-bold text-white sm:text-base">{name}</p>

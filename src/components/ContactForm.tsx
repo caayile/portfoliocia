@@ -8,7 +8,8 @@ export function ContactForm({ to }: { to: string }) {
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
-    setNextUrl(`${window.location.origin}/kontak?sent=1`);
+    const base = process.env.NEXT_PUBLIC_BASE_PATH || "";
+    setNextUrl(`${window.location.origin}${base}/kontak?sent=1`);
     setSent(new URLSearchParams(window.location.search).get("sent") === "1");
   }, []);
 

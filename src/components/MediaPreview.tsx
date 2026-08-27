@@ -1,5 +1,6 @@
 "use client";
 
+import { withBase } from "@/lib/paths";
 import { useEffect, useRef, useState } from "react";
 
 export function isPdfUrl(url: string) {
@@ -17,13 +18,14 @@ export function MediaPreview({
   className?: string;
   contain?: boolean;
 }) {
+  const url = withBase(src);
   if (!src) return null;
   if (isPdfUrl(src)) {
-    return <PdfThumb src={src} className={className} contain={contain} />;
+    return <PdfThumb src={url} className={className} contain={contain} />;
   }
   return (
     // eslint-disable-next-line @next/next/no-img-element
-    <img src={src} alt={alt} className={`${className} ${contain ? "object-contain" : "object-cover"}`} />
+    <img src={url} alt={alt} className={`${className} ${contain ? "object-contain" : "object-cover"}`} />
   );
 }
 
@@ -47,7 +49,7 @@ function PdfThumb({ src, className, contain }: { src: string; className: string;
         setFailed(false);
         setReady(false);
         const pdfjs = await import("pdfjs-dist");
-        pdfjs.GlobalWorkerOptions.workerSrc = "/pdf.worker.min.mjs";
+        pdfjs.GlobalWorkerOptions.workerSrc = withBase("/pdf.worker.min.mjs");
         loadingTask = pdfjs.getDocument({ url: toAbsoluteUrl(src) });
         const pdf = await loadingTask.promise;
         if (cancelled) return;
